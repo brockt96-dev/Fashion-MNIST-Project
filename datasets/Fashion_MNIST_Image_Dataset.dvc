@@ -1,0 +1,6 @@
+outs:
+- md5: 2308a7fd63978d66c06d3f23ad617e60.dir
+  size: 37431638
+  nfiles: 70002
+  hash: md5
+  path: Fashion_MNIST_Image_Dataset
