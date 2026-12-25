@@ -1,9 +1,3 @@
-# Data
-datasets/
-
-# Environment
-env/ 
-
 # Keys
 key.txt
 key.txt.pub
