@@ -1,7 +1,0 @@
-[core]
-    remote = myremote
-['remote "myremote"']
-    url = gdrive://1PGBo2WBUKmBah6zcBty0bs_Wa9thXfSE
-    gdrive_acknowledge_abuse = true
-    gdrive_client_id = 683129637423-chlrf65qpr3j67qeu21kvqir43cimlm2.apps.googleusercontent.com
-    gdrive_client_secret = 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
